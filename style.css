@@ -57,12 +57,10 @@ button {
     display: flex;
     align-items: center;
     margin-top: 10px;
-    font-size: 1.2em;
 }
 
 #bombs {
     display: flex;
-    margin-left: 8px;
 }
 
 #powerup-timer {
